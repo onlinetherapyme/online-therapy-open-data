@@ -12,11 +12,12 @@ Two open datasets from [OnlineTherapy.me](https://onlinetherapy.me), an independ
 
 ## 2. Medicare psychotherapy rates by locality, 2026 and 2027
 
-`medicare-psychotherapy-rates-2026-2027.csv`: what Medicare pays for each psychotherapy code (90791, 90832, 90834, 90837, 90846, 90847, 90853, 90839, 90840, 90785, 96127) in each of Medicare's 109 payment localities, for 2026 and for 2027 under CMS's final rule (CMS-1848-F), at the full rate, the 85% rate (psychiatric NPs and PAs) and the 75% rate (LCSWs, LMFTs and LPCs), plus the facility rate.
+`medicare-psychotherapy-rates-2026-2027.csv`: what Medicare pays for each psychotherapy code (90791, 90832, 90834, 90837, 90846, 90847, 90853, 90839, 90840, 90785, 96127) in each of Medicare's 109 payment localities. The standard non-facility and facility amounts are before patient cost sharing. The 85% and 75% columns illustrate clinician payment levels for eligible services. Read locality IDs as text.
 
-- Computed from CMS's physician fee schedule files (RVUs, GPCIs and each year's conversion factor) and checked against the payment amounts CMS publishes. National 90837 goes from $167.00 (2026) to $183.37 (2027), +9.8%.
-- Lookup by state, locality and license: [Medicare therapy rates](https://onlinetherapy.me/for-therapists/medicare-rates)
-- Citable version with a DOI: [10.5281/zenodo.24086523](https://doi.org/10.5281/zenodo.24086523)
+- Updated January 1, 2027 from the December 17 reissue of CMS PFREV27A. H.R. 2290 extended the revised amounts through December 31, 2027. The 2026 rows are unchanged. The full national non-facility fee for 90837 before geographic adjustment rose from $167.00 in 2026 to $187.71 in 2027.
+- [Find a rate by state, locality and license](https://onlinetherapy.me/for-therapists/medicare-rates)
+- [2027 payment file](https://www.cms.gov/medicare/payment/fee-schedules/physician/national-payment-amount-file/pfrev27a)
+- [January revision](https://doi.org/10.5281/zenodo.25859823) · [November archive](https://doi.org/10.5281/zenodo.24086523)
 
 ## The full dataset
 
